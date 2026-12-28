@@ -1,0 +1,5 @@
+call 9876543210 karo|call [PHONE] karo
+mera PAN ABCPE1234F hai|mera PAN [PAN] hai
+double nine 87654321 pe call karo|[PHONE] pe call karo
+9876543210 9123456789|[PHONE] [PHONE]
+2 9876543210 pe call karo|2 [PHONE] pe call karo
